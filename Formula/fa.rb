@@ -1,10 +1,10 @@
 class Fa < Formula
   desc "Developer CLI for FlightAssistant — upload PX4 .ulg logs and diagnose flights"
   homepage "https://flightassistant.app"
-  url "https://registry.npmjs.org/@flightassistant/cli/-/cli-1.4.0.tgz"
-  sha256 "7a075d0719bc1bf54c0ca86fee31d5ffecfd595e082c6143eb56a5c75ff81998"
-  license "MIT"
-  version "1.4.0"
+  url "https://registry.npmjs.org/@flightassistant/cli/-/cli-1.5.0.tgz"
+  sha256 "29b9b714a4365e346fa0a35147bd990c7d48dd4993b1bda1c6f59dda9151cb51"
+  license "Apache-2.0"
+  version "1.5.0"
 
   depends_on "node"
 
